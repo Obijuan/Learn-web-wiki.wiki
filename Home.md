@@ -88,3 +88,4 @@ Se lanza el servidor. Lo vemos con un navegador:
 
 Esto es lo que obtenemos:
 
+![](https://github.com/Obijuan/Learn-web-wiki/blob/main/Log/Images/2025-04-23_Initial.png)   
