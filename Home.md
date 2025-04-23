@@ -134,5 +134,9 @@ footer_content: "By Obijuan. Probando..."
 color_scheme: dark
 ```
 
+Bueno... me gusta... me lo quedo... Voy a ir probándolo poco a poco. El siguiente paso es probarlo en Remoto. Hasta ahora lo he probado directamente desde el repo clonaro (el template) en local... Voy a seguir las instrucciones para hacer que se vea en remoto. A ver qué pasa...
+
+Lo voy a meter en el repo de esta wiki: Learn-web-wiki
+
 
 
