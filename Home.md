@@ -16,5 +16,10 @@ Al principio no funcionaba, porque había seleccionado la carpeta /docs y ahí n
 
 ## Jekyll
 
-Voy a hacer algunas pruebas con Jekyll
+Voy a hacer algunas pruebas con Jekyll. No me termina de convencer, pero lo voy a probar... Voy a probar con este tema de github: https://github.com/just-the-docs/just-the-docs
+
+Así es como queda: https://just-the-docs.com/
+
+No me gusta que sea un tema "light". Prefiero los Dark... no obstante voy a aprovechar para probar... Quiero aprender el flujo de trabajo
+
 
