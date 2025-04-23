@@ -111,5 +111,28 @@ Este es el resultado:
 Estoy leyendo esta documentación para aprender a manejar Just-the-docs: https://just-the-docs.github.io/just-the-docs/  
 Reconozco que cada vez me está gustando más...
 
+¡Vaaamos!! He encontrado cómo cambiar a modo **DARK**!!! Es más... en la demo se puede poner un botón para cambiar el tema a light..
+
+![](https://github.com/Obijuan/Learn-web-wiki/blob/main/Log/Images/2025-04-23_Ej04-Home-dark.png)  
+
+Esto se consigue cambiando el fichero _config.yml:
+
+```yml
+title: Learn-web-wiki
+description: Probando Jekyll y el tema just-the-docs-template
+theme: just-the-docs
+
+url: https://obijuan.github.io/Learn-web-wiki/
+
+# Quitar/poner el buscador true/false
+search_enabled: false
+
+# Poner una nota a pie de página
+footer_content: "By Obijuan. Probando..."
+
+# CAMBIAR EL COLOR DEL TEMA!!!! light/dark
+color_scheme: dark
+```
+
 
 
