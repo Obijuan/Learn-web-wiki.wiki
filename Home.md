@@ -22,4 +22,69 @@ Así es como queda: https://just-the-docs.com/
 
 No me gusta que sea un tema "light". Prefiero los Dark... no obstante voy a aprovechar para probar... Quiero aprender el flujo de trabajo
 
+Voy a seguir las instrucción de aquí: https://github.com/just-the-docs/just-the-docs-template
+
+Voy a trabajar directamente con ese template, y luego me lo llevo a Learn-web-wiki....
+
+Me clono el repo en local:
+
+```bash
+obijuan@JANEL:~/Develop$ git clone https://github.com/just-the-docs/just-the-docs-template.git
+```
+
+Entramos en repo y ejecutamos estos comandos:
+
+```bash
+obijuan@JANEL:~/Develop/just-the-docs-template$ sudo bundle install
+[sudo] password for obijuan: 
+Don't run Bundler as root. Installing your bundle as root will break this application for all non-root users on this machine.
+Bundler 2.6.8 is running, but your lockfile was generated with 2.5.9. Installing Bundler 2.5.9 and restarting using that version.
+Fetching gem metadata from https://rubygems.org/.
+Fetching bundler 2.5.9
+Installing bundler 2.5.9
+Don't run Bundler as root. Installing your bundle as root will break this application for all non-root users on this machine.
+Fetching gem metadata from https://rubygems.org/..........
+Fetching csv 3.3.2
+Fetching google-protobuf 4.29.3 (x86_64-linux)
+Fetching json 2.9.1
+Fetching rexml 3.4.0
+Fetching ffi 1.17.1 (x86_64-linux-gnu)
+Installing csv 3.3.2
+Installing json 2.9.1 with native extensions
+Installing rexml 3.4.0
+Installing google-protobuf 4.29.3 (x86_64-linux)
+Installing ffi 1.17.1 (x86_64-linux-gnu)
+Fetching sass-embedded 1.83.4 (x86_64-linux-gnu)
+Installing sass-embedded 1.83.4 (x86_64-linux-gnu)
+Fetching jekyll-sass-converter 3.0.0
+Installing jekyll-sass-converter 3.0.0
+Fetching jekyll-include-cache 0.2.1
+Installing jekyll-include-cache 0.2.1
+Fetching just-the-docs 0.10.1
+Installing just-the-docs 0.10.1
+Bundle complete! 2 Gemfile dependencies, 38 gems now installed.
+Use `bundle info [gemname]` to see where a bundled gem is installed.
+obijuan@JANEL:~/Develop/just-the-docs-template$ 
+```
+
+Lo ejecuto como root porque sino da un error de permisos... seguramente tenga algo mal intalado con el bundle este... Seguimos
+
+```bash
+obijuan@JANEL:~/Develop/just-the-docs-template$ bundle exec jekyll serve
+Configuration file: /home/obijuan/Develop/just-the-docs-template/_config.yml
+            Source: /home/obijuan/Develop/just-the-docs-template
+       Destination: /home/obijuan/Develop/just-the-docs-template/_site
+ Incremental build: disabled. Enable with --incremental
+      Generating... 
+[...]
+Run in verbose mode to see all warnings.
+                    done in 0.244 seconds.
+ Auto-regeneration: enabled for '/home/obijuan/Develop/just-the-docs-template'
+    Server address: http://127.0.0.1:4000
+  Server running... press ctrl-c to stop.
+```
+
+Se lanza el servidor. Lo vemos con un navegador:
+
+Esto es lo que obtenemos:
 
