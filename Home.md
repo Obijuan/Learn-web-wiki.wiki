@@ -95,3 +95,13 @@ El tema es claro, pero la cosa no está mal... Voy a ver cómo puedo hacer para 
 Edito el fichero **index.md**, y escribo markdown normal. Parece la que la cosa funciona
 
 ![](https://github.com/Obijuan/Learn-web-wiki/blob/main/Log/Images/2025-04-23_Ej02-Home-modificado.png)  
+
+He probado a poner una imagen. Todo bien, al menos en local... En el markdown no meto la url, sino directametne el fichero con la imagen
+
+```md
+[...]
+![](Obijuan.png)
+[...]
+```
+
+![](https://github.com/Obijuan/Learn-web-wiki/blob/main/Log/Images/2025-04-23_Ej03-Home-obijuan.png)  
