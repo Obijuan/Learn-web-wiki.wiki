@@ -104,4 +104,9 @@ He probado a poner una imagen. Todo bien, al menos en local... En el markdown no
 [...]
 ```
 
+Este es el resultado:
+
 ![](https://github.com/Obijuan/Learn-web-wiki/blob/main/Log/Images/2025-04-23_Ej03-Home-obijuan.png)  
+
+
+
