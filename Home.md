@@ -8,4 +8,7 @@ Las wikis siempre me han gustado. Llevo muchísimos años usándolas. En los úl
 
 Voy a probar a usar páginas estáticas, pero en vez de hacerlas en html, quiero que estén en markdown. La idea es subirlas a github pages... No sé si me terminará de convercer. Para eso he creado este repo. Quiero hacer pruebas
 
+Lo primero que voy a hacer es transformar el repo en una github-page. Hace mucho que no lo hago. Me imagino que habrán cambiado muchas cosas
+
+
 
