@@ -10,5 +10,9 @@ Voy a probar a usar páginas estáticas, pero en vez de hacerlas en html, quiero
 
 Lo primero que voy a hacer es transformar el repo en una github-page. Hace mucho que no lo hago. Me imagino que habrán cambiado muchas cosas
 
+OK. Ya tengo este repo operativo como github page: https://obijuan.github.io/Learn-web-wiki/
+Lo he configurado para que se los ficheros html los lea del directorio /docs
+Al principio no funcionaba, porque había seleccionado la carpeta /docs y ahí no había todavía ningún fichero html ni .md
+
 
 
