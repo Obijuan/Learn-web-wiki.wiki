@@ -108,5 +108,8 @@ Este es el resultado:
 
 ![](https://github.com/Obijuan/Learn-web-wiki/blob/main/Log/Images/2025-04-23_Ej03-Home-obijuan.png)  
 
+Estoy leyendo esta documentación para aprender a manejar Just-the-docs: https://just-the-docs.github.io/just-the-docs/  
+Reconozco que cada vez me está gustando más...
+
 
 
