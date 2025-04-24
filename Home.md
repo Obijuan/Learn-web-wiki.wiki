@@ -187,3 +187,8 @@ Siiiiii!!!! ya está operativa!!! Vaaaamos!!!!!
 ![](https://github.com/Obijuan/Learn-web-wiki/blob/main/wiki/Log/Images/2025-04-24_Ej02-web.png)  
 
 Me gusta!!!! Ahora voy a hacer pruebas, primero en local y luego subo
+Listo... ya tengo el flujo de trabajo más o menos controlado
+
+## obijuan.github.io
+
+Es el momento de llevarlo a mi página principal
