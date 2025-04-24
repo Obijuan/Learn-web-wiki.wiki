@@ -175,6 +175,7 @@ Ahora ejecutamos: `bundle exec jekyll serve`. Se lanza el servidor y vemos perfe
 Ahora modifico `.github/workflows/pages.yml` según lo que indican en la documentación, para que la página se genere en el directorio docs y luego se suba
 
 Parece que está todo listo... pues nada... vamos a subirlo todo... a ver qué pasa...
+Se está ejecutando el workflow... se supone que está generando la web...
 
 
 
