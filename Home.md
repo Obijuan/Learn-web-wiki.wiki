@@ -186,3 +186,4 @@ Siiiiii!!!! ya está operativa!!! Vaaaamos!!!!!
 
 ![](https://github.com/Obijuan/Learn-web-wiki/blob/main/wiki/Log/Images/2025-04-24_Ej02-web.png)  
 
+Me gusta!!!! Ahora voy a hacer pruebas, primero en local y luego subo
