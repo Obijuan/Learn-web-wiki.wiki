@@ -193,3 +193,5 @@ Listo... ya tengo el flujo de trabajo más o menos controlado
 
 Es el momento de llevarlo a mi página principal
 Lo primero que hago es crear el directorio doc, y mover lo que tengo ahora a esa página
+Ahora me muevo el template de just-the-docs... 
+Al hacer el commit sale un error! Voy a hacer cambios en la web para que todo se estabilice... y hacer más pruebas
