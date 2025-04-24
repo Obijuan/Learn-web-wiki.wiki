@@ -172,5 +172,9 @@ obijuan@JANEL:~/Develop/Learn-web-wiki$
 ```
 
 Ahora ejecutamos: `bundle exec jekyll serve`. Se lanza el servidor y vemos perfectamente la página en el navegador
+Ahora modifico `.github/workflows/pages.yml` según lo que indican en la documentación, para que la página se genere en el directorio docs y luego se suba
+
+Parece que está todo listo... pues nada... vamos a subirlo todo... a ver qué pasa...
+
 
 
