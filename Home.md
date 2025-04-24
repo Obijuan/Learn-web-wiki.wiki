@@ -195,3 +195,9 @@ Es el momento de llevarlo a mi página principal
 Lo primero que hago es crear el directorio doc, y mover lo que tengo ahora a esa página
 Ahora me muevo el template de just-the-docs... 
 Al hacer el commit sale un error! Voy a hacer cambios en la web para que todo se estabilice... y hacer más pruebas
+
+Joder... sigue petando....
+
+```
+Error:  Logging at level: debug Configuration file: /github/workspace/./docs/_config.yml Theme: just-the-docs github-pages 232 | Error: The just-the-docs theme could not be found. 
+```
