@@ -2,7 +2,7 @@
 
 Mis notas sobre experimentos web y con la wiki
 
-## 2025-04-23
+# 2025-04-23
 
 Las wikis siempre me han gustado. Llevo muchísimos años usándolas. En los últimos 10 años he estado usando las wikis de Github. Sin embargo me he enterado hace poco que NO SON VISIBLES POR LOS BUSCADORES. Y estoy es una pena porque entonces la información de la wiki queda oculata a la gente. Yo suelo usar el propio buscador (google) para acceder cualquier información, incluso mía, pero la información contenida en las wikis NO está. Sí que aparecen los enlaces a los repositorios, pero nada más...
 
@@ -137,6 +137,8 @@ color_scheme: dark
 Bueno... me gusta... me lo quedo... Voy a ir probándolo poco a poco. El siguiente paso es probarlo en Remoto. Hasta ahora lo he probado directamente desde el repo clonaro (el template) en local... Voy a seguir las instrucciones para hacer que se vea en remoto. A ver qué pasa...
 
 Lo voy a meter en el repo de esta wiki: Learn-web-wiki
+
+# 2025-04-24
 
 
 
