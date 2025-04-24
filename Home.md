@@ -211,3 +211,5 @@ Siiiiiiiiiiiiiii!!! Joder... ya funciona!!!!!!
 
 Me conecto a https://obijuan.github.io/ y sale la página nueva, la misma que tenía en Learn-web-wiki... Ahora ya la puedo cambiar, pero en markdown!!
 
+Cada vez que hago un push en el repo, se activan dos workflow... el de just-doc y el de jekyll (que falla)... pero la web funciona... No tengo claro cuál es el problema, pero de momento todo funciona
+
