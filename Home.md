@@ -171,4 +171,6 @@ obijuan@JANEL:~/Develop/Learn-web-wiki$ tree
 obijuan@JANEL:~/Develop/Learn-web-wiki$
 ```
 
+Ahora ejecutamos: `bundle exec jekyll serve`. Se lanza el servidor y vemos perfectamente la página en el navegador
+
 
