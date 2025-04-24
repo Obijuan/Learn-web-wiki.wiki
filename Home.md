@@ -176,6 +176,9 @@ Ahora modifico `.github/workflows/pages.yml` según lo que indican en la documen
 
 Parece que está todo listo... pues nada... vamos a subirlo todo... a ver qué pasa...
 Se está ejecutando el workflow... se supone que está generando la web...
+Ha terminado con éxito. Esta es la action en cuestión:
+
+![](https://github.com/Obijuan/Learn-web-wiki/blob/main/wiki/Log/Images/2025-04-24_Ej01-github-actions.png) 
 
 
 
