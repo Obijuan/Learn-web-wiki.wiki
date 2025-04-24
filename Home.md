@@ -140,6 +140,6 @@ Lo voy a meter en el repo de esta wiki: Learn-web-wiki
 
 # 2025-04-24
 
-Es el momento de subir de meter just-the-docs en este repo. Sigo las instrucciónes del Readme de aquí: https://github.com/just-the-docs/just-the-docs
+Es el momento de subir de meter just-the-docs en este repo. Sigo las instrucciónes del Readme de aquí: https://github.com/just-the-docs/just-the-docs-template
 
 
