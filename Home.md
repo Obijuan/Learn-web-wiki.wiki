@@ -180,5 +180,9 @@ Ha terminado con éxito. Esta es la action en cuestión:
 
 ![](https://github.com/Obijuan/Learn-web-wiki/blob/main/wiki/Log/Images/2025-04-24_Ej01-github-actions.png) 
 
+Ahora me conecto a la página nueva: https://obijuan.github.io/Learn-web-wiki/
 
+Siiiiii!!!! ya está operativa!!! Vaaaamos!!!!!
+
+![](https://github.com/Obijuan/Learn-web-wiki/blob/main/wiki/Log/Images/2025-04-24_Ej02-web.png)  
 
