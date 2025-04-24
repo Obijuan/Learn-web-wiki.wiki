@@ -142,4 +142,33 @@ Lo voy a meter en el repo de esta wiki: Learn-web-wiki
 
 Es el momento de subir de meter just-the-docs en este repo. Sigo las instrucciónes del Readme de aquí: https://github.com/just-the-docs/just-the-docs-template?tab=readme-ov-file#hosting-your-docs-from-an-existing-project-repo
 
+* Añado el fichero `.github/workflows/pages.yml`  
+* Copio los ficheros en `docs`
+
+Así es como tengo la estructura así:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-web-wiki$ tree
+.
+├── docs
+│   ├── _config.yml
+│   ├── Gemfile
+│   ├── Gemfile.lock
+│   ├── test.html
+│   ├── index.md
+│   ├── Obijuan.png
+│   └── pagina.md
+├── README.md
+└── wiki
+    └── Log
+        └── Images
+            ├── 2025-04-23_Ej02-Home-modificado.png
+            ├── 2025-04-23_Ej03-Home-obijuan.png
+            ├── 2025-04-23_Ej04-Home-dark.png
+            └── 2025-04-23_Initial.png
+
+5 directories, 12 files
+obijuan@JANEL:~/Develop/Learn-web-wiki$
+```
+
 
