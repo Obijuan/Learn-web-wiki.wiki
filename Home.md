@@ -94,7 +94,7 @@ El tema es claro, pero la cosa no está mal... Voy a ver cómo puedo hacer para 
 
 Edito el fichero **index.md**, y escribo markdown normal. Parece la que la cosa funciona
 
-![](https://github.com/Obijuan/Learn-web-wiki/blob/main/Log/Images/2025-04-23_Ej02-Home-modificado.png)  
+![](https://github.com/Obijuan/Learn-web-wiki/blob/main/wiki/Log/Images/2025-04-23_Ej02-Home-modificado.png)  
 
 He probado a poner una imagen. Todo bien, al menos en local... En el markdown no meto la url, sino directametne el fichero con la imagen
 
@@ -106,14 +106,14 @@ He probado a poner una imagen. Todo bien, al menos en local... En el markdown no
 
 Este es el resultado:
 
-![](https://github.com/Obijuan/Learn-web-wiki/blob/main/Log/Images/2025-04-23_Ej03-Home-obijuan.png)  
+![](https://github.com/Obijuan/Learn-web-wiki/blob/main/wiki/Log/Images/2025-04-23_Ej03-Home-obijuan.png)  
 
 Estoy leyendo esta documentación para aprender a manejar Just-the-docs: https://just-the-docs.github.io/just-the-docs/  
 Reconozco que cada vez me está gustando más...
 
 ¡Vaaamos!! He encontrado cómo cambiar a modo **DARK**!!! Es más... en la demo se puede poner un botón para cambiar el tema a light..
 
-![](https://github.com/Obijuan/Learn-web-wiki/blob/main/Log/Images/2025-04-23_Ej04-Home-dark.png)  
+![](https://github.com/Obijuan/Learn-web-wiki/blob/main/wiki/Log/Images/2025-04-23_Ej04-Home-dark.png)  
 
 Esto se consigue cambiando el fichero _config.yml:
 
