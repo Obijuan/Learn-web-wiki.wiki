@@ -145,7 +145,7 @@ Es el momento de subir de meter just-the-docs en este repo. Sigo las instrucció
 * Añado el fichero `.github/workflows/pages.yml`  
 * Copio los ficheros en `docs`
 
-Así es como tengo la estructura así:
+Así es como tengo la estructura:
 
 ```bash
 obijuan@JANEL:~/Develop/Learn-web-wiki$ tree
