@@ -192,3 +192,4 @@ Listo... ya tengo el flujo de trabajo más o menos controlado
 ## obijuan.github.io
 
 Es el momento de llevarlo a mi página principal
+Lo primero que hago es crear el directorio doc, y mover lo que tengo ahora a esa página
