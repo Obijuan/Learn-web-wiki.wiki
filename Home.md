@@ -224,4 +224,6 @@ Estoy siguiendo las instrucciones del quick start: https://docsify.js.org/#/quic
 
 Joder... pues es verdad que ha sido muy muy fácil!! Ya lo tengo! https://obijuan.github.io/Tutorial-Siliwiz
 
+La solución en principio está bien... y la página me convence... PERO claro, tiene un problema. Se renderiza en el navegador. Los bots no leen la información... sólo el html que invoca programas javascript... Hay que buscar otra solución...
+
 
