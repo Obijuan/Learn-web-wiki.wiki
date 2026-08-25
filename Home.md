@@ -213,3 +213,10 @@ Me conecto a https://obijuan.github.io/ y sale la página nueva, la misma que te
 
 Cada vez que hago un push en el repo, se activan dos workflow... el de just-doc y el de jekyll (que falla)... pero la web funciona... No tengo claro cuál es el problema, pero de momento todo funciona
 
+# 2026-08-25
+
+Para hacer tutoriales como si fuesen wikis voy a probar otra herramienta: Docsify. Voy a seguir las instrucciones que se indican aquí:
+https://docsify.js.org/#/?id=docsify
+
+Voy a crear un repositorio nuevo, llamado **Tutorial-Siliwiz**. Voy a hacer pruebas, y si me convence pongo ahí el markdown del tutorial actual
+
