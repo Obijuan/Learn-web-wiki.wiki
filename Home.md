@@ -226,4 +226,10 @@ Joder... pues es verdad que ha sido muy muy fácil!! Ya lo tengo! https://obijua
 
 La solución en principio está bien... y la página me convence... PERO claro, tiene un problema. Se renderiza en el navegador. Los bots no leen la información... sólo el html que invoca programas javascript... Hay que buscar otra solución...
 
+## mdbook
+
+Voy a probar mdbook:
+
+https://rust-lang.github.io/mdBook/index.html
+
 
