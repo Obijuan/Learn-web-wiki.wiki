@@ -234,4 +234,5 @@ https://rust-lang.github.io/mdBook/index.html
 
 Listo! Ya lo tengo:  https://obijuan.github.io/Tutorial-Siliwiz
 
+La verdad es que no está nada mal... es sencillo de utilizar y queda bastante bien. Me gusta mucho, además, que esté hecho con rust
 
