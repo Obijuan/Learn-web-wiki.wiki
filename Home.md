@@ -220,3 +220,6 @@ https://docsify.js.org/#/?id=docsify
 
 Voy a crear un repositorio nuevo, llamado **Tutorial-Siliwiz**. Voy a hacer pruebas, y si me convence pongo ahí el markdown del tutorial actual
 
+Estoy siguiendo las instrucciones del quick start: https://docsify.js.org/#/quickstart. Indican que se instale docsify a través de npm... pero no me apetece ahora actualizar npm... Voy a intentar hacer "a pelo", que según indican en la documentación, es posible 
+
+
