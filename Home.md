@@ -261,4 +261,5 @@ obijuan@JANEL:~/Develop/Tutorial-Magic$ mdbook init
 
 ```
 7. Añadir las acciones de github
+8. Configurar github pages
 
