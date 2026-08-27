@@ -263,6 +263,6 @@ obijuan@JANEL:~/Develop/Tutorial-Magic$ mdbook init
 8. Configurar github pages
 9. En la configuracion seleccionar configuracion de mdbook
   Esto crea el fichero de las github actions para mdbook
-
+10. Añadir la URL en la página de github
 
 
