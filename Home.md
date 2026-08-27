@@ -252,5 +252,11 @@ Voy a recopilar los pasos
 ```
 obijuan@JANEL:~/Develop/Tutorial-Magic$ mdbook init
 ```
-5. 
+5. Lanzar el servidor y abrilo en el navegador: `mdbook serve --open`
+6. Modificar SUMMARY.md para incorporar la introducción
+```md
+# Summary
 
+[Introduccion](01-intro.md)
+
+```
