@@ -265,4 +265,6 @@ obijuan@JANEL:~/Develop/Tutorial-Magic$ mdbook init
   Esto crea el fichero de las github actions para mdbook
 10. Añadir la URL en la página de github
 
+Con todo esto ya tenemos una página básica para empezar la documentación!
+
 
