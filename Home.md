@@ -260,6 +260,9 @@ obijuan@JANEL:~/Develop/Tutorial-Magic$ mdbook init
 [Introduccion](01-intro.md)
 
 ```
-7. Añadir las acciones de github
 8. Configurar github pages
+9. En la configuracion seleccionar configuracion de mdbook
+  Esto crea el fichero de las github actions para mdbook
+
+
 
