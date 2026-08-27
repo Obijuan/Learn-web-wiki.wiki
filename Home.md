@@ -236,3 +236,15 @@ Listo! Ya lo tengo:  https://obijuan.github.io/Tutorial-Siliwiz
 
 La verdad es que no está nada mal... es sencillo de utilizar y queda bastante bien. Me gusta mucho, además, que esté hecho con rust
 
+# Jueves, 27-Agosto-2026
+
+Me convence mucho mdbook!!. Voy a migrar el tutorial de Magic desde su Log hasta la nueva wiki, y voy a aprovechar para documentar el flujo de trabajo para hacerlo cada vez más rápido
+
+* Log original: https://github.com/Obijuan/Learn-open-silicon/wiki/Log
+* Tutorial de destino: Tutorial de Magic, en github
+
+Voy a recopilar los pasos
+
+1. Tener instalado mdbook. https://rust-lang.github.io/mdBook/index.html
+2. Crear el repositorio donde estará el tutorial: Tutorial de Magic
+
