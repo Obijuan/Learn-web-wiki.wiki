@@ -247,4 +247,10 @@ Voy a recopilar los pasos
 
 1. Tener instalado mdbook. https://rust-lang.github.io/mdBook/index.html
 2. Crear el repositorio donde estará el tutorial: Tutorial de Magic
+3. Clonar el repositorio localmente
+4. Inicializar mdbook: `mdbook init`
+```
+obijuan@JANEL:~/Develop/Tutorial-Magic$ mdbook init
+```
+5. 
 
