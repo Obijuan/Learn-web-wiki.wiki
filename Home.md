@@ -260,3 +260,5 @@ obijuan@JANEL:~/Develop/Tutorial-Magic$ mdbook init
 [Introduccion](01-intro.md)
 
 ```
+7. Añadir las acciones de github
+
